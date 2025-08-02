@@ -1,0 +1,5 @@
+- [ ] desktop design
+- [ ] desktop lightbox
+- [ ] cart
+- [ ] active states
+- [ ] animations

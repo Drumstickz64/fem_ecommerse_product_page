@@ -31,7 +31,7 @@
         </ul>
       </div>
       <div
-        class="nav-background absolute size-full bg-black opacity-70 z-10"
+        class="nav-background absolute size-full bg-black opacity-75 z-10"
       ></div>
     </nav>
   </div>

@@ -1,7 +1,17 @@
 @import "tailwindcss";
 
+@theme {
+  --color-neutral-blue-300: hsl(223, 64%, 98%);
+  --color-neutral-blue-500: hsl(220, 14%, 75%);
+  --color-neutral-blue-700: hsl(219, 9%, 45%);
+  --color-neutral-blue-900: hsl(220, 13%, 13%);
+
+  --color-primary: hsl(26, 100%, 55%);
+  --color-primary-pale: hsl(25, 100%, 94%);
+}
+
 :root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-family: "Kumbh Sans", system-ui, Avenir, Helvetica, Arial, sans-serif;
 
   color-scheme: light dark;
 

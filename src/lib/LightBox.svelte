@@ -25,7 +25,7 @@
   });
 </script>
 
-<div class="lightbox relative">
+<div class="lightbox relative aspect-square">
   <div
     bind:this={imagesContainer}
     class="overflow-x-scroll flex snap-x snap-mandatory"
